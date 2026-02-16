@@ -1,13 +1,7 @@
-# Nom du projet
+# Rebonnte
 
-Application iOS pour gérer des médicaments.
-
-## Table des matières
-
-* [Installation](#installation)
-* [Usage](#usage)
-* [Fonctionnalités](#fonctionnalités)
-* [Contribuer](#contribuer)
+Rebonte est une application iOS développée en Swift permettant de gérer des médicaments et leur historique.  
+Le projet suit une architecture MVVM et inclut une pipeline CI/CD pour automatiser les tests unitaires et le build.
 
 ## Installation
 
@@ -35,6 +29,47 @@ L'application permet de gérer des médicaments.
 * Créer un médicament avec nom, aisle et stock
 * Modifier ou supprimer un médicament existant
 * Filtrer la liste par nom et/ou trier par nom ou stock
+
+## Architecture
+
+Le projet utilise le pattern **MVVM (Model - View - ViewModel)** afin de garantir :
+
+- une séparation claire des responsabilités
+- un code testable
+- une meilleure maintenabilité
+
+- 
+---
+
+## Tests unitaires
+
+Le projet inclut des **tests unitaires** pour vérifier la logique métier.
+
+Les tests permettent de valider :
+
+- la logique des ViewModels
+- le bon fonctionnement des services
+- la fiabilité du code lors des modifications
+
+Les tests sont exécutés automatiquement via la pipeline CI/CD.
+
+## CI/CD
+
+Une pipeline CI/CD est configurée avec **GitHub Actions**.
+
+Elle permet automatiquement :
+
+- l'exécution des tests unitaires
+- la vérification de la validité du build
+- la détection des erreurs avant intégration
+
+La pipeline se déclenche :
+
+- à chaque push
+- à chaque pull request
+
+Fichier de configuration :
+.github/workflows/ci.yml
 
 ## Contribuer
 
